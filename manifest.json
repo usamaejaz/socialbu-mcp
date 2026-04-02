@@ -1,0 +1,36 @@
+{
+  "name": "socialbu-mcp",
+  "display_name": "SocialBu MCP Server",
+  "description": "Remote MCP server for scheduling posts, managing publishing workflows, generating social content, and pulling analytics across connected social accounts.",
+  "version": "0.1.0",
+  "server": {
+    "type": "remote",
+    "url": "https://socialbu.com/mcp",
+    "authentication": {
+      "supported": ["oauth", "bearer-token"]
+    }
+  },
+  "website": "https://socialbu.com/mcp-server",
+  "repository": {
+    "visibility": "intended-public-artifact"
+  },
+  "vendor": {
+    "name": "SocialBu",
+    "contact": "usama.ejaz@socialbu.com",
+    "url": "https://socialbu.com"
+  },
+  "capabilities": [
+    "post-management",
+    "content-generation",
+    "analytics-and-insights",
+    "automations",
+    "account-management",
+    "content-curation"
+  ],
+  "examples": [
+    "Schedule a post for tomorrow at 10am on Twitter and LinkedIn.",
+    "Show me my top 5 posts from this week.",
+    "Generate 3 caption variations for this image.",
+    "Which of my automations are currently active?"
+  ]
+}
